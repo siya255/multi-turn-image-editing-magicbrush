@@ -12,7 +12,7 @@ Each member ran one editor. I ran the **MagicBrush** editor (InstructPix2Pix fin
 
 ## What I did
 
-- Ran the editor on the MagicBrush test split on Kaggle (2× NVIDIA T4): 1,053 single-turn edits with 0 errors, about 25.6 s per edit.
+- Ran the editor on the MagicBrush test split on Kaggle (2× NVIDIA T4): 3,356 edits across the experiments below, at a median of 23.9 s per edit and 2.7 GB of GPU memory.
 - Ran a one-factor hyper-parameter sweep (7 settings × 60 dev edits) to check the default settings.
 - Ran the multi-turn chains, a no-edit control, all six instruction orders plus repeated seeds, and masked (spatially constrained) editing.
 - Split the long runs across two Kaggle notebooks in parallel and merged the outputs for evaluation.
@@ -21,7 +21,7 @@ Each member ran one editor. I ran the **MagicBrush** editor (InstructPix2Pix fin
 
 ## Results (MagicBrush editor)
 
-Drift is measured as LPIPS to the original image outside the edited region (lower is better).
+Drift is measured as LPIPS to the original image outside the edited region (lower is better). Full tables: [`results/summary.md`](results/summary.md).
 
 | Question | Result |
 |---|---|
